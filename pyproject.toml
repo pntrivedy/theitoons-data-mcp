@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-theitoons-data"
+version = "1.0.0"
+description = "MCP server for TheIToons Data API: Instagram, YouTube, Google Maps, Google Search and web scrape tools."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["mcp", "instagram", "youtube", "google-maps", "web-scraping"]
+dependencies = []
+
+[project.scripts]
+mcp-theitoons-data = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]

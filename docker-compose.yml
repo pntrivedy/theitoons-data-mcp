@@ -1,0 +1,13 @@
+# Example self host setup. For the production VPS the service joins the
+# external "web" network and Traefik routes /mcp on the API host to it.
+services:
+  mcp-theitoons-data:
+    build: .
+    container_name: mcp-theitoons-data
+    restart: unless-stopped
+    environment:
+      - MCP_TRANSPORT=http
+      - MCP_PORT=8090
+      - THEITOONS_API_BASE=https://anyapi.preraktrivedi.com
+    ports:
+      - "127.0.0.1:8090:8090"

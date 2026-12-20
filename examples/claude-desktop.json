@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "theitoons-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://anyapi.preraktrivedi.com/mcp",
+        "--header",
+        "X-API-Key: YOUR_KEY"
+      ]
+    }
+  }
+}

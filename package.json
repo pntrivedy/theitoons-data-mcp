@@ -1,0 +1,38 @@
+{
+  "name": "mcp-theitoons-data",
+  "version": "1.0.0",
+  "description": "Instagram, YouTube, Maps, Search and web scrape data tools for AI agents, pay per call.",
+  "license": "MIT",
+  "bin": {
+    "mcp-theitoons-data": "bin/mcp-theitoons-data.js"
+  },
+  "files": [
+    "server.py",
+    "tools.json",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "python3 server.py",
+    "start:http": "python3 server.py --http",
+    "test": "python3 smoke_test.py"
+  },
+  "keywords": [
+    "mcp",
+    "instagram",
+    "youtube",
+    "google-maps",
+    "web-scraping",
+    "theitoons"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.pntrivedy/theitoons-data",
+  "homepage": "https://theitoons.com/data-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pntrivedy/theitoons-data-mcp.git"
+  }
+}

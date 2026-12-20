@@ -1,0 +1,524 @@
+{
+  "tools": [
+    {
+      "name": "google_search",
+      "sku": "google.search",
+      "path": "/v1/google/search",
+      "priceUsdPerCall": 0.001,
+      "description": "Search Google and return organic results with titles, links and snippets. Native endpoint google.search, POST /v1/google/search. Price $0.001 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_basic_profile",
+      "sku": "instagram.basic_profile",
+      "path": "/v1/instagram/basic_profile",
+      "priceUsdPerCall": 0.0008,
+      "description": "Get a basic Instagram profile by numeric user id. Native endpoint instagram.basic_profile, POST /v1/instagram/basic_profile. Price $0.0008 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "userId": {
+            "type": "string",
+            "description": "Numeric user id"
+          }
+        },
+        "required": [
+          "userId"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_post",
+      "sku": "instagram.post",
+      "path": "/v1/instagram/post",
+      "priceUsdPerCall": 0.0012,
+      "description": "Get details for an Instagram post or reel from its URL, including caption, counts and media info. Native endpoint instagram.post, POST /v1/instagram/post. Price $0.0012 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_post_comments",
+      "sku": "instagram.post_comments",
+      "path": "/v1/instagram/post_comments",
+      "priceUsdPerCall": 0.0012,
+      "description": "Get comments for an Instagram post or reel from its URL. Pass cursor to page. Native endpoint instagram.post_comments, POST /v1/instagram/post_comments. Price $0.0012 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          },
+          "cursor": {
+            "type": "string",
+            "description": "Pagination cursor"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_profile",
+      "sku": "instagram.profile",
+      "path": "/v1/instagram/profile",
+      "priceUsdPerCall": 0.001,
+      "description": "Get a full Instagram profile by handle, including bio, links, counts and verified status. Native endpoint instagram.profile, POST /v1/instagram/profile. Price $0.001 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "Username handle without @"
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_profile_contact",
+      "sku": "instagram.profile_contact",
+      "path": "/v1/instagram/profile_contact",
+      "priceUsdPerCall": 0.0014,
+      "description": "Get public contact details for an Instagram profile by handle, where the account publishes them. Native endpoint instagram.profile_contact, POST /v1/instagram/profile_contact. Price $0.0014 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "Username handle without @"
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_reels_search",
+      "sku": "instagram.reels_search",
+      "path": "/v1/instagram/reels_search",
+      "priceUsdPerCall": 0.0012,
+      "description": "Search Instagram reels by keyword query. Native endpoint instagram.reels_search, POST /v1/instagram/reels_search. Price $0.0012 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_search_hashtag",
+      "sku": "instagram.search_hashtag",
+      "path": "/v1/instagram/search_hashtag",
+      "priceUsdPerCall": 0.0012,
+      "description": "Search Instagram posts by hashtag, without the hash sign. Native endpoint instagram.search_hashtag, POST /v1/instagram/search_hashtag. Price $0.0012 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "hashtag": {
+            "type": "string",
+            "description": "Hashtag without #"
+          }
+        },
+        "required": [
+          "hashtag"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_similar_profiles",
+      "sku": "instagram.similar_profiles",
+      "path": "/v1/instagram/similar_profiles",
+      "priceUsdPerCall": 0.001,
+      "description": "Get Instagram profiles similar to a given handle. Native endpoint instagram.similar_profiles, POST /v1/instagram/similar_profiles. Price $0.001 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "Username handle without @"
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_suggested_profiles",
+      "sku": "instagram.suggested_profiles",
+      "path": "/v1/instagram/suggested_profiles",
+      "priceUsdPerCall": 0.001,
+      "description": "Get suggested Instagram profiles for a given handle. Native endpoint instagram.suggested_profiles, POST /v1/instagram/suggested_profiles. Price $0.001 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "Username handle without @"
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_user_posts",
+      "sku": "instagram.user_posts",
+      "path": "/v1/instagram/user_posts",
+      "priceUsdPerCall": 0.0012,
+      "description": "Get recent posts for an Instagram profile URL. Native endpoint instagram.user_posts, POST /v1/instagram/user_posts. Price $0.0012 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "instagram_user_reels",
+      "sku": "instagram.user_reels",
+      "path": "/v1/instagram/user_reels",
+      "priceUsdPerCall": 0.0012,
+      "description": "Get recent reels for an Instagram handle. Native endpoint instagram.user_reels, POST /v1/instagram/user_reels. Price $0.0012 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "Username handle without @"
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "maps_place",
+      "sku": "maps.place",
+      "path": "/v1/maps/place",
+      "priceUsdPerCall": 0.0015,
+      "description": "Get details for a place on Google Maps, such as address, phone, hours and rating. Native endpoint maps.place, POST /v1/maps/place. Price $0.0015 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          },
+          "location": {
+            "type": "string",
+            "description": "City or location"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "maps_reviews",
+      "sku": "maps.reviews",
+      "path": "/v1/maps/reviews",
+      "priceUsdPerCall": 0.0015,
+      "description": "Get Google Maps reviews for a place. Native endpoint maps.reviews, POST /v1/maps/reviews. Price $0.0015 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          },
+          "location": {
+            "type": "string",
+            "description": "City or location"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "maps_search",
+      "sku": "maps.search",
+      "path": "/v1/maps/search",
+      "priceUsdPerCall": 0.0012,
+      "description": "Search Google Maps for places matching a query, optionally in a location. Native endpoint maps.search, POST /v1/maps/search. Price $0.0012 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          },
+          "location": {
+            "type": "string",
+            "description": "City or location"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "web_scrape",
+      "sku": "web.scrape",
+      "path": "/v1/web/scrape",
+      "priceUsdPerCall": 0.0015,
+      "description": "Fetch a web page and return its readable text and metadata. Native endpoint web.scrape, POST /v1/web/scrape. Price $0.0015 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_channel",
+      "sku": "youtube.channel",
+      "path": "/v1/youtube/channel",
+      "priceUsdPerCall": 0.0009,
+      "description": "Find a YouTube channel by search query and return channel details. Native endpoint youtube.channel, POST /v1/youtube/channel. Price $0.0009 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_channel_shorts",
+      "sku": "youtube.channel_shorts",
+      "path": "/v1/youtube/channel_shorts",
+      "priceUsdPerCall": 0.001,
+      "description": "Get shorts from a YouTube channel found by query. Native endpoint youtube.channel_shorts, POST /v1/youtube/channel_shorts. Price $0.001 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_channel_videos",
+      "sku": "youtube.channel_videos",
+      "path": "/v1/youtube/channel_videos",
+      "priceUsdPerCall": 0.001,
+      "description": "Get videos from a YouTube channel URL. Native endpoint youtube.channel_videos, POST /v1/youtube/channel_videos. Price $0.001 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_search",
+      "sku": "youtube.search",
+      "path": "/v1/youtube/search",
+      "priceUsdPerCall": 0.0009,
+      "description": "Search YouTube videos by query. Native endpoint youtube.search, POST /v1/youtube/search. Price $0.0009 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_search_shorts",
+      "sku": "youtube.search_shorts",
+      "path": "/v1/youtube/search_shorts",
+      "priceUsdPerCall": 0.001,
+      "description": "Search YouTube shorts by query. Native endpoint youtube.search_shorts, POST /v1/youtube/search_shorts. Price $0.001 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_video",
+      "sku": "youtube.video",
+      "path": "/v1/youtube/video",
+      "priceUsdPerCall": 0.0009,
+      "description": "Get details for a YouTube video from its URL. Native endpoint youtube.video, POST /v1/youtube/video. Price $0.0009 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_video_comments",
+      "sku": "youtube.video_comments",
+      "path": "/v1/youtube/video_comments",
+      "priceUsdPerCall": 0.0009,
+      "description": "Get comments for a YouTube video URL. Pass cursor to page. Native endpoint youtube.video_comments, POST /v1/youtube/video_comments. Price $0.0009 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          },
+          "cursor": {
+            "type": "string",
+            "description": "Pagination cursor"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_video_transcript",
+      "sku": "youtube.video_transcript",
+      "path": "/v1/youtube/video_transcript",
+      "priceUsdPerCall": 0.0016,
+      "description": "Get the transcript for a YouTube video URL. Native endpoint youtube.video_transcript, POST /v1/youtube/video_transcript. Price $0.0016 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_video_transcript_full",
+      "sku": "youtube.video_transcript_full",
+      "path": "/v1/youtube/video_transcript_full",
+      "priceUsdPerCall": 0.0019,
+      "description": "Get the full transcript for a YouTube video URL, with timing where available. Native endpoint youtube.video_transcript_full, POST /v1/youtube/video_transcript_full. Price $0.0019 per successful call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Full URL"
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

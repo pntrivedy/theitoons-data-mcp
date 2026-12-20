@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pntrivedy/theitoons-data",
+  "title": "TheIToons Data API",
+  "description": "Instagram, YouTube, Maps, Search and web scrape data tools for AI agents, pay per call.",
+  "version": "1.0.0",
+  "websiteUrl": "https://theitoons.com/data-api",
+  "repository": {
+    "url": "https://github.com/pntrivedy/theitoons-data-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://anyapi.preraktrivedi.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "TheIToons Data API key",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
