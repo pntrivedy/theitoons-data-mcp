@@ -4,7 +4,7 @@
   "title": "TheIToons Data API",
   "description": "Instagram, YouTube, Maps, Search and web scrape data tools for AI agents, pay per call.",
   "version": "1.0.0",
-  "websiteUrl": "https://theitoons.com/data-api",
+  "websiteUrl": "https://app.theitoons.com/developers",
   "repository": {
     "url": "https://github.com/pntrivedy/theitoons-data-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://anyapi.preraktrivedi.com/mcp",
+      "url": "https://app.theitoons.com/mcp",
       "headers": [
         {
           "name": "X-API-Key",

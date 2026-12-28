@@ -28,10 +28,10 @@ instagram, youtube, google-maps, google-search, web-scraping, social-media,
 lead-research, data-api, transcripts, reviews
 
 ## Endpoint
-https://anyapi.preraktrivedi.com/mcp (streamable HTTP, X-API-Key header)
+https://app.theitoons.com/mcp (streamable HTTP, X-API-Key header)
 
 ## Pricing note
-Per successful call, USD. See https://anyapi.preraktrivedi.com/pricing
+Per successful call, USD. See https://app.theitoons.com/developers
 Tools: google_search, instagram_basic_profile, instagram_post, instagram_post_comments, instagram_profile, instagram_profile_contact, instagram_reels_search, instagram_search_hashtag, instagram_similar_profiles, instagram_suggested_profiles, instagram_user_posts, instagram_user_reels, maps_place, maps_reviews, maps_search, web_scrape, youtube_channel, youtube_channel_shorts, youtube_channel_videos, youtube_search, youtube_search_shorts, youtube_video, youtube_video_comments, youtube_video_transcript, youtube_video_transcript_full.
 
 ## Install snippet (Cursor)
@@ -39,7 +39,7 @@ Tools: google_search, instagram_basic_profile, instagram_post, instagram_post_co
 {
   "mcpServers": {
     "theitoons-data": {
-      "url": "https://anyapi.preraktrivedi.com/mcp",
+      "url": "https://app.theitoons.com/mcp",
       "headers": { "X-API-Key": "YOUR_KEY" }
     }
   }

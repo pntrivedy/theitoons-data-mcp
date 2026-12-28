@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "theitoons-data": {
-      "url": "https://anyapi.preraktrivedi.com/mcp",
+      "url": "https://app.theitoons.com/mcp",
       "headers": {
         "X-API-Key": "YOUR_KEY"
       }

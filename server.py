@@ -23,7 +23,7 @@ SERVER_VERSION = "1.0.0"
 API_BASE = os.environ.get("THEITOONS_API_BASE", "https://anyapi.preraktrivedi.com").rstrip("/")
 # Public URL shown to clients. Differs from API_BASE when the hosted server
 # calls the native API over a private container network.
-PUBLIC_BASE = os.environ.get("THEITOONS_PUBLIC_BASE", "https://anyapi.preraktrivedi.com").rstrip("/")
+PUBLIC_BASE = os.environ.get("THEITOONS_PUBLIC_BASE", "https://app.theitoons.com").rstrip("/")
 UPSTREAM_TIMEOUT = float(os.environ.get("THEITOONS_TIMEOUT", "90"))
 MAX_RESULT_CHARS = 200000
 SUPPORTED_PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"]
@@ -83,7 +83,7 @@ def tool_result(tool, arguments, api_key):
                     "text": (
                         "Missing API key. Send your TheIToons Data API key in the "
                         "X-API-Key header (remote HTTP) or set THEITOONS_API_KEY "
-                        "(stdio). Pricing and key info: " + PUBLIC_BASE + "/pricing"
+                        "(stdio). Pricing and key info: " + PUBLIC_BASE + "/developers"
                     ),
                 }
             ],
@@ -137,7 +137,7 @@ def handle_rpc(msg, api_key):
                     "Tools wrap TheIToons Data API (Instagram, YouTube, Google Maps, "
                     "Google Search, web scrape). Each tool call is billed per successful "
                     "call to the API key supplied by the caller. Prices are in each tool "
-                    "description and at " + PUBLIC_BASE + "/pricing"
+                    "description and at " + PUBLIC_BASE + "/developers"
                 ),
             }
         )
@@ -237,7 +237,7 @@ class Handler(BaseHTTPRequestHandler):
                 "endpoint": "/mcp",
                 "tools": len(TOOLS),
                 "auth": "Send your TheIToons Data API key in the X-API-Key header on POST /mcp.",
-                "pricing": PUBLIC_BASE + "/pricing",
+                "pricing": PUBLIC_BASE + "/developers",
                 "openapi": PUBLIC_BASE + "/openapi.json",
             })
         else:

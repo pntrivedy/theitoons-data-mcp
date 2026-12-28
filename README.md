@@ -7,8 +7,8 @@ reviews, Google Search, and web page scraping.
 
 Each tool call goes to the native API at https://anyapi.preraktrivedi.com and is
 billed per successful call to your own API key. Prices run from $0.0008 to
-$0.0019 per call. Full pricing: https://anyapi.preraktrivedi.com/pricing
-OpenAPI spec: https://anyapi.preraktrivedi.com/openapi.json
+$0.0019 per call. Full pricing: https://app.theitoons.com/developers
+OpenAPI spec: https://app.theitoons.com/openapi.json
 
 You need a TheIToons Data API key. The server never stores your key. On remote
 HTTP it forwards the key from your request header. On stdio it reads it from an
@@ -16,13 +16,13 @@ environment variable.
 
 ## Option 1: Remote HTTP (no install)
 
-Endpoint: `https://anyapi.preraktrivedi.com/mcp`
+Endpoint: `https://app.theitoons.com/mcp`
 Transport: streamable HTTP. Auth header: `X-API-Key: YOUR_KEY`
 
 ### Claude Code
 
 ```bash
-claude mcp add --transport http theitoons-data https://anyapi.preraktrivedi.com/mcp --header "X-API-Key: YOUR_KEY"
+claude mcp add --transport http theitoons-data https://app.theitoons.com/mcp --header "X-API-Key: YOUR_KEY"
 ```
 
 ### Cursor
@@ -33,7 +33,7 @@ Add this to `.cursor/mcp.json` in your project, or to your global Cursor MCP con
 {
   "mcpServers": {
     "theitoons-data": {
-      "url": "https://anyapi.preraktrivedi.com/mcp",
+      "url": "https://app.theitoons.com/mcp",
       "headers": { "X-API-Key": "YOUR_KEY" }
     }
   }
@@ -49,7 +49,7 @@ Add this to `.cursor/mcp.json` in your project, or to your global Cursor MCP con
       "command": "npx",
       "args": [
         "-y", "mcp-remote",
-        "https://anyapi.preraktrivedi.com/mcp",
+        "https://app.theitoons.com/mcp",
         "--header", "X-API-Key: YOUR_KEY"
       ]
     }
@@ -92,7 +92,7 @@ docker run -p 8090:8090 mcp-theitoons-data
 Or without Docker: `python3 server.py --http --port 8090`
 
 Set `THEITOONS_API_BASE` if you run your own native API deployment.
-Default is https://anyapi.preraktrivedi.com
+Default is https://anyapi.preraktrivedi.com (backend data API; public MCP at https://app.theitoons.com/mcp)
 
 ## Tools
 
@@ -133,11 +133,11 @@ parameters keep working.
 ## Quick test
 
 ```bash
-curl -s https://anyapi.preraktrivedi.com/mcp/health
-curl -s -X POST https://anyapi.preraktrivedi.com/mcp \
+curl -s https://app.theitoons.com/mcp/health
+curl -s -X POST https://app.theitoons.com/mcp \
   -H 'Content-Type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
-curl -s -X POST https://anyapi.preraktrivedi.com/mcp \
+curl -s -X POST https://app.theitoons.com/mcp \
   -H 'Content-Type: application/json' \
   -H 'X-API-Key: YOUR_KEY' \
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"google_search","arguments":{"query":"test"}}}'
