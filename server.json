@@ -3,7 +3,7 @@
   "name": "io.github.pntrivedy/theitoons-data",
   "title": "TheIToons Data API",
   "description": "Instagram, YouTube, Maps, Search and web scrape data tools for AI agents, pay per call.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://app.theitoons.com/developers",
   "repository": {
     "url": "https://github.com/pntrivedy/theitoons-data-mcp",
