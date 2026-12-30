@@ -1,3 +1,6 @@
+> **Deprecated — use [TheIToons Brand & Market Intelligence MCP](https://github.com/pntrivedy/theitoons-mcp).**
+> This listing was superseded by `io.github.pntrivedy/theitoons-intelligence`. `https://app.theitoons.com/mcp` now serves the packaged research tools (brand brief, content pulse, creator scorecard, social footprint, AI visibility, monitors). The 25 raw data tools documented below now live at `https://anyapi.preraktrivedi.com/mcp`.
+
 # TheIToons Data API MCP Server
 
 MCP server for TheIToons Data API. Gives Claude, Cursor and other MCP clients
