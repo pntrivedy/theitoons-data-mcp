@@ -3,6 +3,8 @@
 
 # TheIToons Data API MCP Server
 
+[![TheIToons Data API MCP server](https://mcprush.com/badge/theitoons-data-api-mcp/card.svg)](https://mcprush.com/to/theitoons-data-api-mcp?ref=badge)
+
 MCP server for TheIToons Data API. Gives Claude, Cursor and other MCP clients
 25 data tools: Instagram profiles, posts, reels, hashtags and comments, YouTube
 search, channels, videos, comments and transcripts, Google Maps places and
